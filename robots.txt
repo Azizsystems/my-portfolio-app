@@ -1,0 +1,9 @@
+# robots.txt — Tells search engines (Google, Bing, etc.) which pages they may crawl.
+# "User-agent: *" applies this rule to every search engine bot.
+User-agent: *
+
+# "Allow: /" permits indexing of the entire public portfolio and blog.
+Allow: /
+
+# Replace "your-domain.com" with your real Vercel or custom domain after deployment.
+Sitemap: https://your-domain.com/sitemap.xml

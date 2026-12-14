@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- sitemap.xml — Lists all public pages so search engines discover and index them faster. -->
+<!-- Replace "https://your-domain.com" with your real domain once deployed on Vercel. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Main portfolio landing page (highest priority) -->
+  <url>
+    <loc>https://your-domain.com/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <!-- Static blog directory -->
+  <url>
+    <loc>https://your-domain.com/blog/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Static blog article: Digital Library Management System -->
+  <url>
+    <loc>https://your-domain.com/blog/digital-library-case-study.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Static blog article: Learning Web Dev in Afaan Oromoo -->
+  <url>
+    <loc>https://your-domain.com/blog/learning-web-dev-afaan-oromoo.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Static blog article: Learning Web Dev in Amharic -->
+  <url>
+    <loc>https://your-domain.com/blog/learning-web-dev-amharic.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

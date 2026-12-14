@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- Static Blog Article 1 — Digital Library Management System Engineering Notes -->
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Designing a Digital Library Management System — Abdulaziz Adam Omar</title>
+  <meta name="description" content="Case study and database design notes for building a Digital Library Management System with Node.js, Express, and MySQL.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html">
+        <span class="brand-monogram" aria-hidden="true">AA</span>
+        <span>← All Articles</span>
+      </a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle Light and Dark Mode">
+        <span id="theme-icon" aria-hidden="true">☾</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container article-main">
+    <article class="about-story">
+      <p class="section-kicker">Architecture • Case Study</p>
+      <h1 class="section-title">Designing a Digital Library Management System with Node.js &amp; MySQL</h1>
+      <p>Paper ledgers break down quickly once a library grows past a few hundred books. Librarians spend too much time flipping pages to check whether a book is available, who borrowed it, and when it is due back.</p>
+      <h2 class="article-subheading">1. Start with Clean Relational Tables</h2>
+      <p>Separating <strong>books</strong>, <strong>members</strong>, and <strong>loans</strong> into normalized MySQL tables prevents duplicate student records and makes overdue queries straightforward. Indexing the ISBN and title columns keeps search fast even on modest hardware.</p>
+      <h2 class="article-subheading">2. Validate Input on Both Client and Server</h2>
+      <p>Using parameterized SQL queries in Express prevents SQL injection, while clear validation messages help librarians fix typos immediately without losing their place.</p>
+      <p class="article-cta"><a class="btn btn-gold" href="../index.html#contact">Discuss a Similar System →</a></p>
+    </article>
+  </main>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

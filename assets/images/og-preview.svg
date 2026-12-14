@@ -1,0 +1,24 @@
+<!-- Open Graph preview card (1200x630) — shown when sharing your link on LinkedIn, X, WhatsApp, Telegram -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Abdulaziz Adam Omar Full-Stack Web Developer Portfolio">
+  <defs>
+    <linearGradient id="ogBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E0D12"/>
+      <stop offset="60%" stop-color="#1E1426"/>
+      <stop offset="100%" stop-color="#28160C"/>
+    </linearGradient>
+    <linearGradient id="ogAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E85D04"/>
+      <stop offset="55%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  <circle cx="1020" cy="140" r="220" fill="#E85D04" opacity="0.12"/>
+  <circle cx="960" cy="520" r="200" fill="#7C3AED" opacity="0.14"/>
+  <rect x="80" y="88" width="140" height="5" rx="2.5" fill="url(#ogAccent)"/>
+  <text x="80" y="160" fill="#D4AF37" font-family="system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="4">PORTFOLIO &amp; CASE STUDIES</text>
+  <text x="80" y="275" fill="#FAF7F2" font-family="Georgia, serif" font-size="76" font-weight="700">Abdulaziz Adam Omar</text>
+  <text x="80" y="355" fill="#E85D04" font-family="system-ui, sans-serif" font-size="34" font-weight="600">Web Developer • BSc Information Systems (2026)</text>
+  <text x="80" y="425" fill="#C9C3D4" font-family="system-ui, sans-serif" font-size="26">Building resilient web applications from Ethiopia for global teams &amp; founders.</text>
+  <text x="80" y="535" fill="#D4AF37" font-family="system-ui, sans-serif" font-size="22" letter-spacing="1">English  •  Afaan Oromoo  •  አማርኛ  •  العربية</text>
+</svg>

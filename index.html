@@ -1,0 +1,1013 @@
+<!doctype html>
+<!-- Declare HTML5 document type for standards-compliant browser rendering -->
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <!-- Use UTF-8 encoding so English, Afaan Oromoo, Amharic (Ethiopic), and Arabic render cleanly -->
+    <meta charset="UTF-8" />
+    <!-- Ensure responsive scaling across phones, tablets, and desktop monitors -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO title & meta description -->
+    <title>
+      Abdulaziz Adam Omar — Web Developer &amp; Information Systems Graduate
+    </title>
+    <meta
+      name="description"
+      content="Portfolio of Abdulaziz Adam Omar — Web Developer and BSc Information Systems graduate (2026) in Ethiopia. Web projects, case studies, and tech education in Afaan Oromoo and Amharic."
+    />
+    <meta name="author" content="Abdulaziz Adam Omar" />
+
+    <!-- Open Graph tags for rich previews on LinkedIn, WhatsApp, Telegram, and X -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Abdulaziz Adam Omar — Web Developer" />
+    <meta
+      property="og:description"
+      content="Web Developer &amp; BSc Information Systems graduate (2026) in Ethiopia. Explore projects, skills, and multilingual tech writing."
+    />
+    <meta property="og:image" content="assets/images/og-preview.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Preconnect to Google Fonts for faster typography loading on slower mobile networks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Load luxury display serif + clean sans + Ethiopic (Amharic) + Arabic fonts with display=swap -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Ethiopic:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- External stylesheet (strict CSP compatible — no inline style tags) -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <!-- Structured Data (Person Schema JSON-LD) for Google Search rich identity graph -->
+    <!-- Security note: type="application/ld+json" is non-executable data, so it passes strict CSP script-src 'self' -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Abdulaziz Adam Omar",
+        "jobTitle": "Web Developer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "ET"
+        },
+        "alumniOf": "BSc in Information Systems (2026)",
+        "knowsLanguage": ["Afaan Oromoo", "Amharic", "English", "Arabic"],
+        "sameAs": [
+          "https://github.com/Azizsystems",
+          "https://www.linkedin.com/in/abdulaziz-adam-535180365"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <!-- Accessibility skip link: lets keyboard users jump straight to main content -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ======================================================================
+       HEADER & NAVIGATION
+       ====================================================================== -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <!-- Brand monogram and name -->
+        <a class="brand-mark" href="#top" aria-label="Abdulaziz Adam Omar Home">
+          <span class="brand-monogram" aria-hidden="true">AA</span>
+          <span class="brand-name">Abdulaziz</span>
+        </a>
+
+        <!-- Primary semantic navigation -->
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links" id="primary-nav-list">
+            <li><a href="#about" data-i18n="nav_about">About</a></li>
+            <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+            <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+            <li>
+              <a href="#experience" data-i18n="nav_experience">Experience</a>
+            </li>
+            <li><a href="#blog" data-i18n="nav_blog">Blog</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Language switcher, Light/Dark theme controller, and mobile menu trigger -->
+        <div class="header-controls">
+          <label for="lang-select" class="hp-field">Choose Language</label>
+          <select
+            id="lang-select"
+            class="lang-select"
+            aria-label="Choose Language"
+          >
+            <option value="en">EN • English</option>
+            <option value="om">OM • Afaan Oromoo</option>
+            <option value="am">AM • አማርኛ</option>
+            <option value="ar">AR • العربية</option>
+          </select>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-pressed="false"
+            aria-label="Toggle Light and Dark Mode"
+          >
+            <span id="theme-icon" class="theme-toggle-icon" aria-hidden="true"
+              >☾</span
+            >
+            <span id="theme-label" class="theme-toggle-text">Dark</span>
+          </button>
+
+          <button
+            type="button"
+            id="menu-toggle"
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav-list"
+            aria-label="Toggle Menu"
+          >
+            <span aria-hidden="true">☰</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main page landmark -->
+    <main id="main-content">
+      <!-- ====================================================================
+         HERO SECTION (THE ONE MEMORABLE FLOWING MOMENT)
+         ==================================================================== -->
+      <section class="hero" id="top" aria-labelledby="hero-heading">
+        <!-- Subtle flowing ambient glow in Fox Orange, Champagne Gold, and Royal Violet -->
+        <div class="hero-aura" aria-hidden="true"></div>
+
+        <div class="container hero-grid">
+          <div>
+            <!-- Primary recruiter headline -->
+            <h1 id="hero-heading">
+              <span data-i18n="hero_greeting">Hello, I am</span>
+              <span class="hero-accent-name">Abdulaziz Adam Omar</span>
+            </h1>
+
+            <!-- Value-focused title line -->
+            <p class="hero-subtitle" data-i18n="hero_role">
+              Web Developer • BSc Information Systems Graduate (2026)
+            </p>
+
+            <!-- Clear 10-second pitch for recruiters, teams, and collaborators -->
+            <p class="hero-lead" data-i18n="hero_lead">
+              I am a web developer and Information Systems graduate (2026) based
+              in Ethiopia. I build clean, responsive, and practical web
+              applications while learning continuously and sharing tech basics
+              in Afaan Oromoo and Amharic.
+            </p>
+
+            <!-- Conversion actions + Downloadable CV -->
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact" data-i18n="cta_hire"
+                >Start a Conversation</a
+              >
+              <a class="btn btn-gold" href="#projects" data-i18n="cta_projects"
+                >View Case Studies</a
+              >
+              <!-- Replace href with assets/docs/Abdulaziz-Adam-Omar-CV.pdf once exported -->
+              <a
+                class="btn btn-ghost"
+                href="assets/docs/Abdulaziz-Adam-Omar-CV.html"
+                download
+                data-i18n="cta_cv"
+                >Download CV</a
+              >
+            </div>
+
+            <!-- Quick scannable proof points -->
+            <div class="hero-proof">
+              <div>
+                <span data-i18n="proof_loc_label">Based in</span>
+                <strong data-i18n="proof_loc_val"
+                  >Ethiopia (Remote-Ready)</strong
+                >
+              </div>
+              <div>
+                <span data-i18n="proof_edu_label">Education</span>
+                <strong data-i18n="proof_edu_val"
+                  >BSc Information Systems (2026)</strong
+                >
+              </div>
+              <div>
+                <span data-i18n="proof_lang_label">Languages</span>
+                <strong data-i18n="proof_lang_val"
+                  >Afaan Oromoo • Amharic • English • Arabic</strong
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Dedicated Portrait Frame (eagerly loaded above the fold for fast LCP) -->
+          <figure class="portrait-card">
+            <div class="portrait-inner">
+              <!-- Swap src to assets/images/profile.webp when you add your photo -->
+              <img
+                class="portrait-img"
+                src="assets/images/profile.webp"
+                alt="Portrait of Abdulaziz Adam Omar, Web Developer"
+                width="400"
+                height="480"
+                loading="eager"
+                decoding="async"
+              />
+              <figcaption class="portrait-caption">
+                <strong data-i18n="portrait_caption"
+                  >Abdulaziz Adam Omar</strong
+                >
+                <span class="portrait-badge" data-i18n="portrait_status"
+                  >Available 2026</span
+                >
+              </figcaption>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+         ABOUT SECTION
+         ==================================================================== -->
+      <section id="about" class="reveal" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker" data-i18n="about_kicker">About Me</p>
+            <h2
+              class="section-title"
+              id="about-heading"
+              data-i18n="about_title"
+            >
+              Steady engineering habits, practical curiosity, and community
+              teaching.
+            </h2>
+          </div>
+
+          <div class="about-layout">
+            <div class="about-story">
+              <p data-i18n="about_p1">
+                I am a 2026 BSc Information Systems graduate and web developer
+                based in Ethiopia. I focus on writing clean, accessible web code
+                that runs reliably on everyday phones and slower connections.
+              </p>
+              <p data-i18n="about_p2">
+                Earlier, I also studied Management before focusing fully on
+                Information Systems and web development, which helps me
+                understand how software supports day-to-day business needs.
+                Alongside growing as a web developer, my long-term goal is to
+                build a technology company and an agricultural venture while
+                teaching tech in Afaan Oromoo and Amharic.
+              </p>
+            </div>
+
+            <aside class="about-pillars" aria-label="Key Personal Pillars">
+              <div class="pillar-item">
+                <p class="pillar-label" data-i18n="pillar_mission_label">
+                  Core Mission
+                </p>
+                <p class="pillar-value" data-i18n="pillar_mission_val">
+                  Build resilient products &amp; teach tech in local Ethiopian
+                  languages
+                </p>
+              </div>
+              <div class="pillar-item">
+                <p class="pillar-label" data-i18n="pillar_ventures_label">
+                  Entrepreneurial Vision
+                </p>
+                <p class="pillar-value" data-i18n="pillar_ventures_val">
+                  Technology Venture &amp; Agri-Tech Company
+                </p>
+              </div>
+              <div class="pillar-item">
+                <p class="pillar-label" data-i18n="pillar_langs_label">
+                  Working Languages
+                </p>
+                <p class="pillar-value" data-i18n="pillar_langs_val">
+                  Afaan Oromoo (Native), Amharic &amp; English (Fluent), Arabic
+                  (Intermediate)
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+         SKILLS SECTION (ASYMMETRIC DOMAIN BANDS)
+         ==================================================================== -->
+      <section id="skills" class="reveal" aria-labelledby="skills-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker" data-i18n="skills_kicker">
+              Technical Stack
+            </p>
+            <h2
+              class="section-title"
+              id="skills-heading"
+              data-i18n="skills_title"
+            >
+              Practical tools for full-stack delivery.
+            </h2>
+            <p class="section-desc" data-i18n="skills_desc">
+              Focused on dependable web technologies, clean interfaces,
+              structured databases, and modern developer workflows.
+            </p>
+          </div>
+
+          <div class="skills-bands">
+            <!-- Primary Full-Stack Web Band -->
+            <div class="skill-group featured-band">
+              <h3>Frontend &amp; Interface Engineering</h3>
+              <p class="skill-group-sub">
+                Responsive layouts, semantic markup, accessibility, and
+                component architectures.
+              </p>
+              <ul class="chip-list">
+                <li class="chip accent">HTML5</li>
+                <li class="chip accent">CSS3</li>
+                <li class="chip accent">JavaScript (ES6+)</li>
+                <li class="chip">React</li>
+                <li class="chip">Next.js</li>
+                <li class="chip">Tailwind CSS</li>
+                <li class="chip">Flutter</li>
+              </ul>
+            </div>
+
+            <!-- Backend & Data Band -->
+            <div class="skill-group">
+              <h3>Backend &amp; Databases</h3>
+              <p class="skill-group-sub">
+                REST APIs, relational data modeling, and scripting.
+              </p>
+              <ul class="chip-list">
+                <li class="chip accent">Node.js</li>
+                <li class="chip accent">Express</li>
+                <li class="chip accent">MySQL</li>
+                <li class="chip">Python</li>
+              </ul>
+            </div>
+
+            <!-- Systems, Tooling & AI Band -->
+            <div class="skill-group">
+              <h3>Infrastructure, Workflow &amp; AI</h3>
+              <p class="skill-group-sub">
+                Version control, networking fundamentals, and AI-assisted
+                engineering.
+              </p>
+              <ul class="chip-list">
+                <li class="chip">Git &amp; GitHub</li>
+                <li class="chip">Networking</li>
+                <li class="chip accent">AI Tools</li>
+                <li class="chip">Web Security (CSP / HTTPS)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+         PROJECTS SECTION (2 FEATURED CASE STUDIES + COMPACT LEDGER)
+         ==================================================================== -->
+      <section id="projects" class="reveal" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker" data-i18n="projects_kicker">
+              Selected Work
+            </p>
+            <h2
+              class="section-title"
+              id="projects-heading"
+              data-i18n="projects_title"
+            >
+              Featured Case Studies
+            </h2>
+            <p class="section-desc" data-i18n="projects_desc">
+              Each project is presented by the real problem it addresses, my
+              role, the technology stack, and the outcome.
+            </p>
+          </div>
+
+          <!-- Featured Case Study 1 -->
+          <article class="case-study">
+            <div class="case-visual has-photo" id="project-visual-1">
+              <img
+                class="case-visual-bg"
+                id="project-img-1"
+                src="assets/images/project-library.webp"
+                alt="Digital Library Management System photo"
+                loading="lazy"
+                decoding="async"
+              />
+              <div>
+                <span class="case-number">01</span>
+                <h3 class="case-visual-title" data-i18n="p1_title">
+                  Digital Library Management System
+                </h3>
+              </div>
+              <div class="case-visual-footer">
+                <span class="case-visual-tag" data-i18n="p1_tag"
+                  >Featured Case Study 01</span
+                >
+                <label class="project-upload-btn" for="project-upload-1"
+                  >Upload Photo</label
+                >
+                <input
+                  type="file"
+                  id="project-upload-1"
+                  class="hp-field project-photo-input"
+                  data-target-img="project-img-1"
+                  data-target-box="project-visual-1"
+                  accept="image/*"
+                />
+              </div>
+            </div>
+
+            <div>
+              <div class="case-meta-grid">
+                <div class="case-field">
+                  <h4 data-i18n="label_problem">Problem</h4>
+                  <p data-i18n="p1_problem">
+                    Paper-based book tracking caused slow searches, overdue
+                    confusion, and manual cataloging errors.
+                  </p>
+                </div>
+                <div class="case-field">
+                  <h4 data-i18n="label_role">My Role</h4>
+                  <p data-i18n="p1_role">
+                    Full-Stack Developer — designed the relational schema,
+                    backend API routes, and librarian dashboard.
+                  </p>
+                </div>
+                <div class="case-field">
+                  <h4 data-i18n="label_tech">Tech Used</h4>
+                  <p data-i18n="p1_tech">
+                    HTML, CSS, JavaScript, Node.js, Express, MySQL
+                  </p>
+                </div>
+                <div class="case-field">
+                  <h4 data-i18n="label_result">Result</h4>
+                  <p data-i18n="p1_result">
+                    Delivered a structured digital catalog with fast search,
+                    member lending logs, and return tracking.
+                  </p>
+                </div>
+              </div>
+              <a
+                class="btn btn-gold"
+                href="https://github.com/Azizsystems"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View on GitHub ↗</a
+              >
+            </div>
+          </article>
+
+          <!-- Featured Case Study 2 (Alternating layout for editorial rhythm) -->
+          <article class="case-study reverse">
+            <div>
+              <div class="case-meta-grid">
+                <div class="case-field">
+                  <h4 data-i18n="label_problem">Problem</h4>
+                  <p data-i18n="p2_problem">
+                    Guests needed a clear, mobile-friendly way to browse room
+                    types, amenities, and booking inquiries without calling
+                    repeatedly.
+                  </p>
+                </div>
+                <div class="case-field">
+                  <h4 data-i18n="label_role">My Role</h4>
+                  <p data-i18n="p2_role">
+                    UI/UX &amp; Frontend Developer — crafted the responsive
+                    booking flow, room showcase, and guest interface.
+                  </p>
+                </div>
+                <div class="case-field">
+                  <h4 data-i18n="label_tech">Tech Used</h4>
+                  <p data-i18n="p2_tech">
+                    HTML, CSS, JavaScript, Responsive UI
+                  </p>
+                </div>
+                <div class="case-field">
+                  <h4 data-i18n="label_result">Result</h4>
+                  <p data-i18n="p2_result">
+                    Created an inviting hospitality experience optimized for
+                    phone screens and straightforward room discovery.
+                  </p>
+                </div>
+              </div>
+              <a
+                class="btn btn-gold"
+                href="https://github.com/Azizsystems"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View on GitHub ↗</a
+              >
+            </div>
+
+            <div class="case-visual has-photo" id="project-visual-2">
+              <img
+                class="case-visual-bg"
+                id="project-img-2"
+                src="assets/images/project-hotel.webp"
+                alt="Wabi Shebelle Hotel App screenshot"
+                loading="lazy"
+                decoding="async"
+              />
+              <div>
+                <span class="case-number">02</span>
+                <h3 class="case-visual-title" data-i18n="p2_title">
+                  Wabi Shebelle Hotel App
+                </h3>
+              </div>
+              <div class="case-visual-footer">
+                <span class="case-visual-tag" data-i18n="p2_tag"
+                  >Featured Case Study 02</span
+                >
+                <label class="project-upload-btn" for="project-upload-2"
+                  >Upload Photo</label
+                >
+                <input
+                  type="file"
+                  id="project-upload-2"
+                  class="hp-field project-photo-input"
+                  data-target-img="project-img-2"
+                  data-target-box="project-visual-2"
+                  accept="image/*"
+                />
+              </div>
+            </div>
+          </article>
+
+          <!-- Smaller Projects Ledger (Clean horizontal rows instead of repetitive card grids) -->
+          <div class="mini-projects-wrap">
+            <h3 class="mini-projects-heading" data-i18n="mini_heading">
+              Additional Builds &amp; Foundations
+            </h3>
+            <div class="project-ledger">
+              <div class="ledger-row">
+                <span class="ledger-title">iPhone Calculator</span>
+                <span class="ledger-desc"
+                  >Precision arithmetic state machine replicating familiar
+                  mobile calculator ergonomics and keyboard support.</span
+                >
+                <span class="ledger-tech">HTML • CSS • Vanilla JS</span>
+                <a
+                  class="ledger-link"
+                  href="https://github.com/Azizsystems"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub ↗</a
+                >
+              </div>
+              <div class="ledger-row">
+                <span class="ledger-title">Classic Snake Game</span>
+                <span class="ledger-desc"
+                  >Smooth HTML5 Canvas game loop with collision detection, score
+                  tracking, and responsive directional controls.</span
+                >
+                <span class="ledger-tech">HTML5 Canvas • JavaScript</span>
+                <a
+                  class="ledger-link"
+                  href="https://github.com/Azizsystems"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub ↗</a
+                >
+              </div>
+              <div class="ledger-row">
+                <span class="ledger-title">This Portfolio Website</span>
+                <span class="ledger-desc"
+                  >Zero-framework, 4-language (including Arabic RTL),
+                  CSP-hardened portfolio engineered for speed and recruiter
+                  clarity.</span
+                >
+                <span class="ledger-tech"
+                  >HTML5 • CSS3 • Vanilla JS • Vercel</span
+                >
+                <a
+                  class="ledger-link"
+                  href="https://github.com/Azizsystems"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub ↗</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+         EXPERIENCE & EDUCATION TIMELINE
+         ==================================================================== -->
+      <section id="experience" class="reveal" aria-labelledby="exp-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker" data-i18n="exp_kicker">
+              Experience &amp; Education
+            </p>
+            <h2 class="section-title" id="exp-heading" data-i18n="exp_title">
+              Grounded in real-world teams and community teaching.
+            </h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <h3 class="timeline-role" data-i18n="exp1_role">
+                Software Development Intern
+              </h3>
+              <p class="timeline-org" data-i18n="exp1_org">
+                Meddawalabu University
+              </p>
+              <p data-i18n="exp1_desc">
+                Contributed to campus software development workflows, database
+                structuring, and interface improvements while collaborating with
+                university technical staff.
+              </p>
+            </article>
+
+            <article class="timeline-item">
+              <h3 class="timeline-role" data-i18n="exp2_role">
+                Volunteer Summer Teacher
+              </h3>
+              <p class="timeline-org" data-i18n="exp2_org">Robe Town</p>
+              <p data-i18n="exp2_desc">
+                Taught foundational computing and digital literacy to local
+                youth during summer classes, breaking down technical topics
+                clearly in Afaan Oromoo and Amharic.
+              </p>
+            </article>
+
+            <article class="timeline-item">
+              <h3 class="timeline-role" data-i18n="exp3_role">
+                BSc in Information Systems (Graduated 2026)
+              </h3>
+              <p class="timeline-org" data-i18n="exp3_org">
+                Undergraduate Degree
+              </p>
+              <p data-i18n="exp3_desc">
+                Focused on software engineering, database systems, computer
+                networking, and enterprise information systems.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+         STATIC BLOG SECTION (NO DATABASE REQUIRED)
+         ==================================================================== -->
+      <section id="blog" class="reveal" aria-labelledby="blog-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker" data-i18n="blog_kicker">
+              Writing &amp; Teaching
+            </p>
+            <h2 class="section-title" id="blog-heading" data-i18n="blog_title">
+              Static Blog &amp; Tech Notes
+            </h2>
+            <p class="section-desc" data-i18n="blog_desc">
+              Fast, database-free articles documenting engineering lessons and
+              technology guides in English and Afaan Oromoo.
+            </p>
+          </div>
+
+          <div class="blog-list">
+            <article class="blog-card featured-post">
+              <div>
+                <span class="blog-tag">Architecture • Case Study</span>
+                <h3>
+                  Designing a Digital Library Management System with Node.js
+                  &amp; MySQL
+                </h3>
+                <p>
+                  Key lessons on relational schema normalization, clean search
+                  queries, and building interfaces that work reliably on campus
+                  networks.
+                </p>
+              </div>
+              <a
+                class="ledger-link"
+                href="blog/digital-library-case-study.html"
+                data-i18n="blog_read"
+                >Read Article →</a
+              >
+            </article>
+
+            <article class="blog-card">
+              <div>
+                <span class="blog-tag">Afaan Oromoo • Tech Education</span>
+                <h3>Barnoota Web Development Afaan Oromootiin Jalqabuu</h3>
+                <p>
+                  Qajeelfama salphaa barattoota HTML, CSS fi JavaScript afaan
+                  dhalootaatiin barachuu barbaadaniif.
+                </p>
+              </div>
+              <a
+                class="ledger-link"
+                href="blog/learning-web-dev-afaan-oromoo.html"
+                data-i18n="blog_read"
+                >Read Article →</a
+              >
+            </article>
+            <article class="blog-card">
+              <div>
+                <span class="blog-tag">አማርኛ • Tech Education</span>
+                <h3>የዌብ ዲቨሎፕመንት መሠረታዊ ትምህርት በአማርኛ</h3>
+                <p>
+                  HTML፣ CSS እና JavaScript በአማርኛ ለመጀመር ቀላል እና ተግባራዊ መመሪያ ለተማሪዎች።
+                </p>
+              </div>
+              <a
+                class="ledger-link"
+                href="blog/learning-web-dev-amharic.html"
+                data-i18n="blog_read"
+                >Read Article →</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+         CONTACT SECTION (FORMSPREE + HONEYPOT + ANTI-SCRAPER EMAIL)
+         ==================================================================== -->
+      <section id="contact" class="reveal" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker" data-i18n="contact_kicker">
+              Get in Touch
+            </p>
+            <h2
+              class="section-title"
+              id="contact-heading"
+              data-i18n="contact_title"
+            >
+              Let's build something dependable together.
+            </h2>
+            <p class="section-desc" data-i18n="contact_desc">
+              Hiring for a web developer role, working on a web project, or
+              interested in tech education? Send a direct message below.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Direct Channels Panel (Minimal personal data exposed) -->
+            <div class="contact-panel">
+              <h3>Direct Channels</h3>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-label">Email (Bot-Protected)</span>
+                  <div id="email-slot">
+                    <button
+                      type="button"
+                      id="reveal-email-btn"
+                      class="btn btn-gold"
+                      data-i18n="contact_reveal_btn"
+                    >
+                      Reveal Email Address
+                    </button>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-label">GitHub</span>
+                  <a
+                    class="ledger-link"
+                    href="https://github.com/Azizsystems"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >github.com/Azizsystems ↗</a
+                  >
+                </li>
+                <li>
+                  <span class="contact-label">LinkedIn</span>
+                  <a
+                    class="ledger-link"
+                    href="https://www.linkedin.com/in/abdulaziz-adam-535180365"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >linkedin.com/in/abdulaziz-adam-535180365 ↗</a
+                  >
+                </li>
+                <li>
+                  <span class="contact-label">Location</span>
+                  <span>Ethiopia (Available Worldwide Remotely)</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Formspree Contact Form with Honeypot & Length Limits -->
+            <!-- ACTION: Replace YOUR_FORMSPREE_ID with your real Formspree endpoint ID (e.g., https://formspree.io/f/xkgwabcd) -->
+            <form
+              id="contact-form"
+              class="contact-form"
+              action="https://formspree.io/f/moewdzag"
+              method="POST"
+              novalidate
+            >
+              <!-- Hidden Honeypot field to catch automated spam bots -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="_gotcha">Leave this field blank</label>
+                <input
+                  type="text"
+                  id="_gotcha"
+                  name="_gotcha"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="sender-name" data-i18n="form_name">Your Name</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  required
+                  minlength="2"
+                  maxlength="80"
+                  autocomplete="name"
+                  placeholder="e.g., Hana Bekele"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="sender-email" data-i18n="form_email"
+                  >Email Address</label
+                >
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  required
+                  maxlength="120"
+                  autocomplete="email"
+                  placeholder="you@company.com"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="sender-topic" data-i18n="form_topic"
+                  >How can I help?</label
+                >
+                <select id="sender-topic" name="topic">
+                  <option value="Web Developer Role">Web Developer Role</option>
+                  <option value="Web / App Project Inquiry">
+                    Web / App Project Inquiry
+                  </option>
+                  <option value="Tech Education / Collaboration">
+                    Tech Education / Collaboration
+                  </option>
+                  <option value="Entrepreneurship / Partnership">
+                    Entrepreneurship / Partnership
+                  </option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="sender-message" data-i18n="form_message"
+                  >Project or Role Details</label
+                >
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  required
+                  minlength="10"
+                  maxlength="1500"
+                  placeholder="Share your timeline, goals, or role details..."
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn-primary"
+                data-i18n="form_submit"
+              >
+                Send Message
+              </button>
+              <!-- Accessible live region announces validation & send results to screen readers -->
+              <p
+                id="form-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p data-i18n="footer_copy">
+          © 2026 Abdulaziz Adam Omar. Built with semantic HTML, modern CSS &amp;
+          vanilla JavaScript.
+        </p>
+        <div
+          class="footer-links"
+          aria-label="Footer Social and Navigation Links"
+        >
+          <!-- Blog icon link -->
+          <a
+            class="footer-icon-link"
+            href="blog/index.html"
+            aria-label="Blog"
+            title="Blog"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H6.5A2.5 2.5 0 0 1 4 17.5v-12Zm2.5-.5a.5.5 0 0 0-.5.5V16a2.5 2.5 0 0 1 1.5-.5H18V5H6.5ZM18 17.5H6.5a.5.5 0 0 0 0 1H18v-1Z"
+              />
+            </svg>
+          </a>
+          <!-- GitHub logo link -->
+          <a
+            class="footer-icon-link"
+            href="https://github.com/Azizsystems"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            title="GitHub"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"
+              />
+            </svg>
+          </a>
+          <!-- LinkedIn logo link -->
+          <a
+            class="footer-icon-link"
+            href="https://www.linkedin.com/in/abdulaziz-adam-535180365"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M8.34 17.34V9.75H5.82V17.34H8.34M7.08 8.71A1.46 1.46 0 1 0 7.08 5.79A1.46 1.46 0 1 0 7.08 8.71M18.18 17.34V13.18C18.18 10.95 16.99 9.91 15.4 9.91C14.12 9.91 13.55 10.62 13.23 11.11V10.08H10.71C10.74 10.79 10.71 17.34 10.71 17.34H13.23V13.28C13.23 13.06 13.25 12.84 13.31 12.69C13.49 12.25 13.89 11.8 14.57 11.8C15.46 11.8 15.81 12.48 15.81 13.47V17.34H18.18Z"
+              />
+            </svg>
+          </a>
+          <!-- Facebook logo link -->
+          <a
+            class="footer-icon-link"
+            href="https://www.facebook.com/share/1Ek7vkkUrC/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            title="Facebook"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"
+              />
+            </svg>
+          </a>
+          <!-- Telegram logo link -->
+          <a
+            class="footer-icon-link"
+            href="https://t.me/Azizi_A11"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Telegram"
+            title="Telegram"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M21.94 4.66a1.15 1.15 0 0 0-1.22-.2L2.76 11.4a1.1 1.1 0 0 0 .06 2.06l4.46 1.48 1.72 5.44a1 1 0 0 0 1.66.41l2.48-2.42 4.66 3.43a1.15 1.15 0 0 0 1.8-.69l2.63-15.2a1.15 1.15 0 0 0-.29-1.25ZM9.74 17.85l.36-3.17 7.66-6.93c.27-.24-.05-.39-.36-.2l-9.46 5.96-3.13-1.04 14.37-5.56-2.06 11.9-3.92-2.88-2.03 1.98-.1.09a.35.35 0 0 1-.53-.15h-.8Z"
+              />
+            </svg>
+          </a>
+          <!-- Direct Gmail compose link for abdulazizadamsr@gmail.com -->
+          <a
+            class="footer-icon-link"
+            id="footer-email-link"
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abdulazizadamsr@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Email Abdulaziz on Gmail"
+            title="Gmail: abdulazizadamsr@gmail.com"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.25-8 5-8-5V6l8 5 8-5v2.25Z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- External scripts loaded with defer so they never block HTML rendering -->
+    <script src="assets/js/translations.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>

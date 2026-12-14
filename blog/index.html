@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- Static Blog Index — Zero database, instant load on slow connections -->
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Abdulaziz Adam Omar</title>
+  <meta name="description" content="Technical articles and Afaan Oromoo web development notes by Abdulaziz Adam Omar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Ethiopic:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Reuse main stylesheet from parent directory -->
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="../index.html">
+        <span class="brand-monogram" aria-hidden="true">AA</span>
+        <span>← Back to Portfolio</span>
+      </a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle Light and Dark Mode">
+        <span id="theme-icon" aria-hidden="true">☾</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container blog-main">
+    <div class="section-header">
+      <p class="section-kicker">Static Blog</p>
+      <h1 class="section-title">Engineering Notes &amp; Local-Language Tech Guides</h1>
+      <p class="section-desc">Plain HTML articles — no CMS, no database, and fast on every network.</p>
+    </div>
+
+    <div class="blog-list">
+      <article class="blog-card featured-post">
+        <div>
+          <span class="blog-tag">Architecture • Case Study</span>
+          <h2>Designing a Digital Library Management System with Node.js &amp; MySQL</h2>
+          <p>How I structured book catalogs, borrowing logs, and search queries for reliability.</p>
+        </div>
+        <a class="ledger-link" href="digital-library-case-study.html">Read Article →</a>
+      </article>
+
+      <article class="blog-card">
+        <div>
+          <span class="blog-tag">Afaan Oromoo • Tech Education</span>
+          <h2>Barnoota Web Development Afaan Oromootiin Jalqabuu</h2>
+          <p>Qajeelfama salphaa barattoota HTML, CSS fi JavaScript afaan dhalootaatiin barachuu barbaadaniif.</p>
+        </div>
+        <a class="ledger-link" href="learning-web-dev-afaan-oromoo.html">Read Article →</a>
+      </article>
+
+      <article class="blog-card">
+        <div>
+          <span class="blog-tag">አማርኛ • Tech Education</span>
+          <h2>የዌብ ዲቨሎፕመንት መሠረታዊ ትምህርት በአማርኛ</h2>
+          <p>HTML፣ CSS እና JavaScript በአማርኛ ለመጀመር ቀላል እና ተግባራዊ መመሪያ ለተማሪዎች።</p>
+        </div>
+        <a class="ledger-link" href="learning-web-dev-amharic.html">Read Article →</a>
+      </article>
+    </div>
+  </main>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

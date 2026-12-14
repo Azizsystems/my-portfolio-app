@@ -1,0 +1,30 @@
+<!-- Clean geometric portrait placeholder SVG — replace with your real photo (e.g. profile.webp) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" role="img" aria-label="Portrait placeholder for Abdulaziz Adam Omar">
+  <defs>
+    <!-- Luxury Fox Orange to Champagne Gold to Deep Violet ambient background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1525"/>
+      <stop offset="55%" stop-color="#2A1810"/>
+      <stop offset="100%" stop-color="#121018"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E85D04"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <!-- Card background -->
+  <rect width="400" height="480" rx="24" fill="url(#bgGrad)"/>
+  <!-- Subtle architectural accent rings -->
+  <circle cx="200" cy="190" r="115" fill="none" stroke="url(#ringGrad)" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="200" cy="190" r="90" fill="none" stroke="#D4AF37" stroke-width="1" stroke-dasharray="4 6" opacity="0.45"/>
+  <!-- Minimalist silhouette icon -->
+  <circle cx="200" cy="168" r="46" fill="#E85D04" opacity="0.22"/>
+  <circle cx="200" cy="168" r="42" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <path d="M116 320 C116 262 152 232 200 232 C248 232 284 262 284 320" fill="#7C3AED" opacity="0.18" stroke="#E85D04" stroke-width="2"/>
+  <!-- Monogram initials -->
+  <text x="200" y="176" text-anchor="middle" fill="#FAF7F2" font-family="Georgia, serif" font-size="24" font-weight="600" letter-spacing="3">AAO</text>
+  <!-- Clear instruction label for replacement -->
+  <text x="200" y="385" text-anchor="middle" fill="#D4AF37" font-family="system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="2">YOUR PORTRAIT HERE</text>
+  <text x="200" y="410" text-anchor="middle" fill="#B8B2C4" font-family="system-ui, sans-serif" font-size="12">Replace assets/images/avatar-placeholder.svg</text>
+</svg>
