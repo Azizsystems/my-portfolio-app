@@ -1151,19 +1151,23 @@ section {
     width: 100%;
   }
   .brand-name {
-    display: none; /* Keep AA monogram on phones so language & theme switchers never clip on the right */
+    display: none; /* Keep AA monogram on phones so controls fit cleanly */
   }
   .header-inner {
-    gap: 1rem;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 0.75rem;
   }
   .header-controls {
     gap: 0.4rem;
-    margin-inline-end: auto; /* Pull controls slightly left, safely inside the header box */
+    margin-inline-start: auto; /* Pins controls to the right corner (left in Arabic RTL) */
+    padding-inline-end: 0;
+    flex-shrink: 0;
   }
   .lang-select {
-    max-width: 110px;
+    max-width: 105px;
     padding: 0.35rem 0.5rem;
-    font-size: 0.85rem;
+    font-size: 0.82rem;
     text-overflow: ellipsis;
   }
   .theme-toggle {
@@ -1175,7 +1179,7 @@ section {
   .menu-toggle {
     width: 38px;
     height: 38px;
-    margin-inline-start: auto;
+    margin-inline-start: 0;
   }
 }
 
