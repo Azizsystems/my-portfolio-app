@@ -247,7 +247,7 @@ img {
 }
 
 .theme-toggle-icon {
-  display: inline-grid;
+  display: grid;
   place-items: center;
   width: 20px;
   height: 20px;
@@ -1131,7 +1131,7 @@ section {
   }
 }
 
-@media (max-width: 560px) {
+@media (max-width: 760px) {
   .case-meta-grid {
     grid-template-columns: 1fr;
   }
@@ -1154,16 +1154,16 @@ section {
     display: none; /* Keep AA monogram on phones so language & theme switchers never clip on the right */
   }
   .header-inner {
-    gap: 0.45rem;
+    gap: 1rem;
   }
   .header-controls {
-    gap: 0.35rem;
+    gap: 0.4rem;
     margin-inline-end: auto; /* Pull controls slightly left, safely inside the header box */
   }
   .lang-select {
-    max-width: 118px;
-    padding: 0.36rem 0.6rem;
-    font-size: 0.78rem;
+    max-width: 110px;
+    padding: 0.35rem 0.5rem;
+    font-size: 0.85rem;
     text-overflow: ellipsis;
   }
   .theme-toggle {
@@ -1173,8 +1173,8 @@ section {
     gap: 0.3rem;
   }
   .menu-toggle {
-    width: 36px;
-    height: 36px;
+    width: 38px;
+    height: 38px;
     margin-inline-start: auto;
   }
 }
