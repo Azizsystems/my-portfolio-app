@@ -4,7 +4,7 @@
    - Primary: Flush Orange (#FF8500)
    - Light Mode: Pure White (#FFFFFF) & Cool Surface (#F7F8FA)
    - Dark Mode: Cod Gray (#121212) & Elevated Dark (#1A1A1A)
-   - Typography: Montserrat (Headings) & Inter (UI / Body)
+   - Typography: Montserrat (Headings) & Inter (UI / Body) + Noto Sans Arabic/Ethiopic
    ========================================================================== */
 
 /* 1. CSS CUSTOM PROPERTIES (LIGHT MODE — CLEAN TECH DEFAULT) */
@@ -88,7 +88,7 @@ body {
   background-color: var(--bg-page);
   color: var(--text-primary);
   line-height: 1.65;
-  overflow-x: hidden;
+  overflow-x: clip; /* Prevents RTL mobile viewport glitches while keeping sticky header working */
   transition: background-color var(--transition-smooth), color var(--transition-smooth);
 }
 
@@ -102,7 +102,7 @@ html[lang="ar"] body {
 .skip-link {
   position: absolute;
   top: -100px;
-  left: 1rem;
+  inset-inline-start: 1rem; /* Mirrors automatically in Arabic RTL */
   z-index: 999;
   background: var(--fox-orange-bright);
   color: #FFFFFF;
@@ -959,13 +959,17 @@ section {
   resize: vertical;
 }
 
+/* RTL-safe Honeypot & visually hidden utility */
 .hp-field {
   position: absolute;
-  left: -9999px;
   width: 1px;
   height: 1px;
-  opacity: 0;
-  pointer-events: none;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .form-status {
@@ -1177,4 +1181,30 @@ section {
 }
 .article-cta {
   margin-top: 2rem;
+}
+
+/* 18. ARABIC (RTL) MOBILE & INTERFACE SUPPORT */
+html[dir="rtl"] {
+  --font-display: 'Noto Sans Arabic', 'Montserrat', sans-serif;
+  --font-sans: 'Noto Sans Arabic', 'Inter', system-ui, sans-serif;
+}
+
+html[dir="rtl"] body {
+  overflow-x: clip;
+  line-height: 1.85;
+  text-align: right;
+}
+
+html[dir="rtl"] .hero h1,
+html[dir="rtl"] .section-title {
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] .header-controls {
+  margin-inline-start: auto;
+}
+
+html[dir="rtl"] .reveal {
+  opacity: 1;
+  transform: none;
 }
